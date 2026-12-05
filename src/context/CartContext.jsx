@@ -13,8 +13,10 @@ import { SIZES } from '../lib/sizes'
 
 const CartContext = createContext()
 
-export const WHATSAPP_NUMBER = '5492213034143'
-export const WHATSAPP_DISPLAY = '221 303-4143'
+// TEMPORAL (dic 2026): se perdió el celular de pedidos. Volver al original
+// cuando se recupere la línea: 5492213034143 / 221 303-4143
+export const WHATSAPP_NUMBER = '5492212263764'
+export const WHATSAPP_DISPLAY = '221 226-3764'
 
 export { SIZES }
 

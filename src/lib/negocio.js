@@ -6,8 +6,10 @@
 export const NEGOCIO = {
   nombre: 'Mr. White Burgers',
   url: 'https://mrwhiteburgers.com.ar',
-  telefono: '+54 9 221 303-4143',
-  whatsapp: '5492213034143',
+  // TEMPORAL (dic 2026): se perdió el celular de pedidos. Volver al original
+  // cuando se recupere la línea: +54 9 221 303-4143 / 5492213034143
+  telefono: '+54 9 221 226-3764',
+  whatsapp: '5492212263764',
   instagram: 'https://www.instagram.com/mr.whiteburgers/',
   // Ficha de Google Maps ("Mr White Burgers La Plata"). La web la usa en "Cómo llegar" y en los datos para Google.
   perfilGoogle: 'https://www.google.com/maps?cid=11826860148380739577',

@@ -101,7 +101,7 @@ export default function Footer() {
             </div>
 
             <motion.a
-              href="https://wa.me/5492213034143"
+              href="https://wa.me/5492212263764"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-full text-sm tracking-widest uppercase"
@@ -137,7 +137,7 @@ export default function Footer() {
                 <InstagramIcon />
               </motion.a>
               <motion.a
-                href="https://wa.me/5492213034143"
+                href="https://wa.me/5492212263764"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-11 h-11 rounded-full flex items-center justify-center text-white/65 hover:text-[#F0C832]"
